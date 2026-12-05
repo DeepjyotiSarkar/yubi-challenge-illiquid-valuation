@@ -1,0 +1,9 @@
+{
+  "bond_id": "NEW-NBFC-2031",
+  "sector": "NBFC",
+  "rating": "AA-",
+  "coupon": 8.9,
+  "freq": 2,
+  "maturity_years": 6.0,
+  "issue_size_cr": 300
+}

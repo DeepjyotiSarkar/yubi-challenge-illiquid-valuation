@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "illiquid"
+version = "1.0.0"
+description = "Illiquid bond valuation with conformally calibrated uncertainty (Yubi challenge, Problem 2)"
+requires-python = ">=3.12"
+# Exact runtime pins; the full transitive lock is requirements.lock.
+dependencies = [
+  "numpy==2.5.3",
+  "pandas==3.0.5",
+  "scikit-learn==1.9.1",
+  "matplotlib==3.11.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.1.1", "hypothesis==6.170.28"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
