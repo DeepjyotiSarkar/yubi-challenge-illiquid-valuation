@@ -1,7 +1,7 @@
 **Submission Header:** Problem 2: Illiquid Asset Valuation & Uncertainty Calibration
 **Candidate Name:** Ritul Kumar Dev
 **Institution & Roll Identifier:** VIT Chennai | 23BRS1370
-**GitHub Repository Link:** `<repo URL>`
+**GitHub Repository Link:** https://github.com/DeepjyotiSarkar/yubi-challenge-illiquid-valuation
 **Target Commit Hash:** `<SHA>`
 
 ## 1. Problem Definition
